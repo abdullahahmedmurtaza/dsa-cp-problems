@@ -36,7 +36,7 @@ public class SecondLargestElement {
         int largest = arr[0];
         int sLargest = -1; //Assuming an array of all +ve values we keep sLargest as -1, otherwise if the array contains -ve numbers, use integer minimum (or whatever the Java equivalent is.)
         for(int i = 0; i < arr.length; i++){
-            if(arr[i] > largest && arr[i] != largest){
+            if(arr[i] > largest){
                 sLargest = largest;
                 largest = arr[i];
             }
