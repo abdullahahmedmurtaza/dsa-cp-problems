@@ -13,8 +13,20 @@ public class RemoveDuplicatesFromSortedArray {
         }
          return index;
     }
+    static int removeDuplicatesFromSortedArrayOptimal(int[] arr){
+        int i = 0;
+        for(int j = 1 ; j < arr.length; j++){
+            if(arr[i] != arr[j]){
+                arr[i+1] = arr[j];
+                i++;
+            }
+        }
+        return i+1;
+    }
     public static void main(String[] args){
         int[] myArr = {1,1,2,2,2,3,3};
+        int[] myArr2 = {1,1,2,2,2,3,3};
         System.out.println(removeDuplicatesFromSortedArrayBrute(myArr));
+        System.out.println(removeDuplicatesFromSortedArrayOptimal(myArr2));
     }
 }
