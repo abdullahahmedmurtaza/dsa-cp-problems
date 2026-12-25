@@ -26,7 +26,7 @@ public class RotateArrayByKPlaces {
         if(k==0)
             return;
         reverseRange(arr,0,k-1);
-        reverseRange(arr,k+1,arr.length-1);
+        reverseRange(arr,k,arr.length-1);
         reverseRange(arr,0,arr.length-1);
     }
 
@@ -36,7 +36,7 @@ public class RotateArrayByKPlaces {
         rotateArrayByKPlacesBrute(myArr,3);
         for(int i : myArr)
             System.out.print(i+" ");
-        rotateArrayByKPlacesBrute(myArr2,3);
+        rotateArrayByKPlacesOptimal(myArr2,3);
         System.out.println();
         for(int i : myArr2)
             System.out.print(i+" ");
